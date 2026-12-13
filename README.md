@@ -14,7 +14,7 @@ Lier le projet à la branche `main` de ce dépôt et choisir sa racine comme « 
 
 Vérifier ensuite le déploiement et son URL dans le tableau de bord Vercel. Cette vitrine ne comprend pas d'authentification ni d'espace équipe privé.
 
-Cet aperçu est statique : les formulaires et l’espace équipe ne sont pas inclus.
+Cet aperçu est statique : la demande d’événement est une démonstration destinée à des données fictives, sans envoi. L’espace équipe n’est pas inclus.
 
 La direction visuelle alterne des surfaces blanc, bleu brume et pêche, avec des aplats bleu outremer réservés aux sections de signature et d’appel à l’action. Une constellation de points reliés sert de motif distinctif ; le corail apporte quelques accents chaleureux.
 

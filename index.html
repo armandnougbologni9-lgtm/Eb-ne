@@ -25,7 +25,7 @@
             <a href="#experiences">Expériences</a>
             <a href="#signature">Notre signature</a>
             <a href="#carnet">Carnet d’idées</a>
-            <a class="button button-outline" href="#contact">Découvrir Ébène <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contact">Demande d’événement <span aria-hidden="true">↗</span></a>
         </nav>
     </header>
 
@@ -134,12 +134,44 @@
             </div>
         </section>
 
-        <section class="contact-banner" id="contact" aria-labelledby="contact-title">
-            <p class="eyebrow"><span></span> APERÇU DU PROJET</p>
-            <h2 id="contact-title">Les grands moments,<br><em>avec justesse.</em></h2>
-            <p class="preview-notice">Cette vitrine statique permet de découvrir le projet. Les formulaires et l’espace équipe ne sont pas inclus dans cet aperçu.</p>
-            <a class="button button-light" href="#accueil">Revenir à l’accueil <span aria-hidden="true">↑</span></a>
-            <span class="contact-orbit" aria-hidden="true"></span>
+        <section class="request-section" id="contact" aria-labelledby="contact-title">
+            <div class="request-intro">
+                <p class="eyebrow eyebrow-dark"><span></span> VOTRE ÉVÉNEMENT</p>
+                <h2 id="contact-title">Imaginons la suite,<br><em>ensemble.</em></h2>
+                <p>Cet aperçu présente les informations qui pourront composer une future demande d’événement.</p>
+                <div class="request-notice" id="request-notice">
+                    <strong>Démonstration uniquement</strong>
+                    <p>L’envoi sera activé plus tard. Ces champs sont destinés à des données fictives : ne saisissez aucune donnée personnelle ou réelle. Rien n’est envoyé à Ébène.</p>
+                </div>
+            </div>
+            <div class="request-card" role="group" aria-labelledby="request-fields-title" aria-describedby="request-notice">
+                <div class="request-card-heading">
+                    <h3 id="request-fields-title">Aperçu de la demande</h3>
+                    <span>NON DISPONIBLE</span>
+                </div>
+                <div class="form-grid">
+                    <label><span>Nom</span><input type="text" autocomplete="off"></label>
+                    <label><span>Téléphone</span><input type="tel" autocomplete="off"></label>
+                    <label><span>E-mail</span><input type="email" autocomplete="off"></label>
+                    <label><span>Type d’événement</span>
+                        <select autocomplete="off">
+                            <option value="">Choisir un type</option>
+                            <option>Mariage ou célébration</option>
+                            <option>Rencontre professionnelle</option>
+                            <option>Événement privé</option>
+                            <option>Autre</option>
+                        </select>
+                    </label>
+                    <label><span>Date</span><input type="date" autocomplete="off"></label>
+                    <label><span>Lieu</span><input type="text" autocomplete="off"></label>
+                    <label class="form-wide"><span>Nombre d’invités</span><input type="number" min="1" autocomplete="off"></label>
+                    <label class="form-wide"><span>Description</span><textarea rows="4" autocomplete="off"></textarea></label>
+                </div>
+                <div class="request-actions">
+                    <p>L’envoi n’est pas encore disponible.</p>
+                    <button class="button request-button" type="button" disabled>Envoyer la demande <span aria-hidden="true">↗</span></button>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -149,7 +181,7 @@
             <span class="brand-name">ÉBÈNE <small>MAISON D’ÉVÉNEMENTS</small></span>
         </a>
         <p>Les grands moments, avec justesse.</p>
-        <a href="#contact">À propos de cet aperçu</a>
+        <a href="#contact">Aperçu de la demande</a>
         <span class="footer-note">© 2026 · Cotonou, Bénin</span>
         <span class="powered-by">Powered by <strong>EMA</strong></span>
     </footer>
