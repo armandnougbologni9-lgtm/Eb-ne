@@ -113,15 +113,15 @@ button, select { cursor: pointer; }
 .hero-scroll { position: absolute; z-index: 4; bottom: 40px; left: 50%; display: flex; align-items: center; gap: 15px; transform: translateX(-50%); color: #d1d0c9; font-size: 7px; letter-spacing: .2em; }
 .hero-scroll i { color: var(--gold); font-size: 15px; font-style: normal; }
 .hero-coordinate { position: absolute; z-index: 4; bottom: 43px; left: 5.5%; color: #a6a7a2; font-size: 7px; letter-spacing: .18em; }
-.experience-index { padding: 112px max(7vw, calc((100vw - 1320px) / 2)) 120px; background: var(--paper); }
-.index-heading { margin-bottom: 49px; display: flex; align-items: end; justify-content: space-between; gap: 45px; }
+.experience-index { padding: clamp(48px, 5.5vw, 84px) max(7vw, calc((100vw - 1320px) / 2)) clamp(56px, 6vw, 88px); background: var(--paper); }
+.index-heading { margin-bottom: 38px; display: flex; align-items: end; justify-content: space-between; gap: 36px; }
 .eyebrow-dark { color: #8d6a43; }
 .eyebrow-dark b { margin-left: 12px; color: #9d9c94; font-size: 7px; font-weight: 500; }
 .index-heading h2, .signature-intro h2, .idea-copy h2 { margin: 18px 0 0; color: #161a1c; font-family: var(--heading); font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; }
 .index-heading h2 em, .idea-copy h2 em { color: #8e6e4a; }
 .index-description { max-width: 380px; margin: 0 4px 5px 0; color: #5e6462; font-size: 14px; line-height: 1.8; }
 .experience-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.experience-card { position: relative; min-height: 420px; overflow: hidden; background: #24292c; color: #f5f1e9; }
+.experience-card { position: relative; min-height: 380px; overflow: hidden; background: #24292c; color: #f5f1e9; }
 .experience-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.78) brightness(.8); transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .5s ease; }
 .experience-card:hover img { transform: scale(1.055); filter: saturate(.96) brightness(.88); }
 .card-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,10,11,.16), transparent 33%, rgba(8,10,11,.75)); }
@@ -130,28 +130,28 @@ button, select { cursor: pointer; }
 .card-caption strong { font-family: var(--heading); font-size: clamp(23px, 2.3vw, 31px); font-weight: 500; letter-spacing: -.04em; line-height: 1.04; }
 .card-caption i { width: 31px; height: 31px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; font-size: 14px; font-style: normal; transition: background .25s ease, color .25s ease; }
 .experience-card:hover .card-caption i { border-color: var(--gold); background: var(--gold); color: var(--night); }
-.signature-section { position: relative; padding: 111px max(10vw, calc((100vw - 1240px) / 2)) 105px; display: grid; grid-template-columns: 1.05fr .95fr; gap: 70px 10%; overflow: hidden; background: #111619; color: var(--paper); }
+.signature-section { position: relative; padding: 80px max(10vw, calc((100vw - 1240px) / 2)); display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px 10%; overflow: hidden; background: #111619; color: var(--paper); }
 .signature-wordmark { position: absolute; right: 7%; bottom: -195px; color: rgba(217,180,123,.045); font-family: var(--brand-serif); font-size: 540px; line-height: 1; pointer-events: none; }
 .signature-intro, .signature-steps { position: relative; z-index: 1; }
 .signature-intro h2 { color: #efede6; font-size: clamp(48px, 5.5vw, 72px); }
 .signature-intro h2 em { color: var(--gold); }
 .signature-intro > p:last-child { max-width: 460px; margin: 23px 0 0; color: #c1c5c2; font-size: 14px; line-height: 1.8; }
 .signature-steps { align-self: end; }
-.signature-steps article { padding: 17px 0; display: grid; grid-template-columns: 35px 1fr; gap: 14px; border-bottom: 1px solid rgba(255,255,255,.14); }
+.signature-steps article { padding: 15px 0; display: grid; grid-template-columns: 35px 1fr; gap: 14px; border-bottom: 1px solid rgba(255,255,255,.14); }
 .signature-steps article:first-child { border-top: 1px solid rgba(255,255,255,.14); }
 .signature-steps article > span { padding-top: 4px; color: var(--gold); font-size: 8px; letter-spacing: .1em; }
 .signature-steps h3 { margin: 0; color: #e9e7df; font-family: var(--heading); font-size: 21px; font-weight: 500; }
 .signature-steps p { max-width: 310px; margin: 6px 0 0; color: #b7bcba; font-size: 13px; line-height: 1.7; }
-.idea-section { padding: 116px max(9vw, calc((100vw - 1240px) / 2)); display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 9%; background: #e2dfd5; }
-.idea-art { position: relative; min-height: 410px; overflow: hidden; background: #141a1d; }
+.idea-section { padding: clamp(72px, 5.8vw, 84px) max(9vw, calc((100vw - 1240px) / 2)); display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 8%; background: #e2dfd5; }
+.idea-art { position: relative; min-height: 370px; overflow: hidden; background: #141a1d; }
 .idea-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.75) brightness(.86); }
 .idea-stamp { position: absolute; top: 23px; left: 23px; width: 60px; height: 60px; display: grid; place-items: center; border: 1px solid rgba(245,231,202,.72); border-radius: 50%; color: #f1dfbf; text-align: center; font-size: 7px; letter-spacing: .14em; line-height: 1.4; transform: rotate(-12deg); }
 .idea-art-caption { position: absolute; right: 19px; bottom: 19px; left: 19px; color: #eee5d3; font-size: 7px; letter-spacing: .18em; }
 .idea-copy h2 { font-size: clamp(45px, 5vw, 69px); }
 .idea-copy > p:not(.eyebrow) { max-width: 420px; margin: 21px 0 24px; color: #5f6562; font-size: 14px; line-height: 1.8; }
 .text-link-dark { color: #252a29; }
-.idea-details { margin-top: 38px; padding-top: 14px; display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(31,35,34,.18); color: #8d8a80; font-size: 7px; letter-spacing: .13em; }
-.contact-banner { position: relative; min-height: 370px; padding: 75px 24px; display: flex; align-items: center; justify-content: center; flex-direction: column; overflow: hidden; background: #171c20; color: #f1eee8; text-align: center; }
+.idea-details { margin-top: 30px; padding-top: 14px; display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(31,35,34,.18); color: #8d8a80; font-size: 7px; letter-spacing: .13em; }
+.contact-banner { position: relative; min-height: 350px; padding: 60px 24px; display: flex; align-items: center; justify-content: center; flex-direction: column; overflow: hidden; background: #171c20; color: #f1eee8; text-align: center; }
 .contact-banner .eyebrow { position: relative; z-index: 1; }
 .contact-banner h2 { position: relative; z-index: 1; margin: 20px 0 24px; font-family: var(--heading); font-size: clamp(40px, 5vw, 68px); font-weight: 500; letter-spacing: -.04em; line-height: 1.08; }
 .contact-banner h2 em { color: var(--gold); }
@@ -221,11 +221,11 @@ button, select { cursor: pointer; }
     .site-nav > a:not(.button) { font-size: 11px; }
     .gallery-card-one { left: 0; }
     .gallery-card-two { right: 0; }
-    .experience-index { padding: 82px 6%; }
-    .experience-card { min-height: 340px; }
-    .signature-section { padding: 85px 8%; gap: 42px 7%; }
-    .idea-section { padding: 85px 7%; gap: 6%; }
-    .idea-art { min-height: 340px; }
+    .experience-index { padding-right: 6%; padding-left: 6%; }
+    .experience-card { min-height: 300px; }
+    .signature-section { padding: 72px 8%; gap: 36px 7%; }
+    .idea-section { padding-right: 7%; padding-left: 7%; gap: 6%; }
+    .idea-art { min-height: 320px; }
 }
 @media (max-width: 640px) {
     html { scroll-padding-top: 68px; }
@@ -239,7 +239,7 @@ button, select { cursor: pointer; }
     .site-nav.is-open { padding-top: 10px; padding-bottom: 18px; display: flex; }
     .site-nav > a:not(.button) { padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: 13px; }
     .site-nav .button { margin-top: 14px; }
-    .showcase-hero { min-height: 740px; height: 100svh; max-height: 890px; }
+    .showcase-hero { min-height: 690px; height: 88svh; max-height: 790px; }
     .gallery-card { width: 62vw; }
     .gallery-card-one { top: 18%; left: -27%; transform: rotateY(18deg) rotateZ(-12deg); }
     .gallery-card-two { top: 20%; right: -25%; transform: rotateY(-16deg) rotateZ(11deg); }
@@ -255,22 +255,22 @@ button, select { cursor: pointer; }
     .hero-scroll { bottom: 26px; gap: 8px; font-size: 6px; }
     .hero-index { right: 5%; bottom: 28px; gap: 5px; font-size: 6px; }
     .hero-index i { width: 18px; }
-    .experience-index { padding: 68px 6% 75px; }
-    .index-heading { margin-bottom: 27px; align-items: flex-start; flex-direction: column; gap: 14px; }
+    .experience-index { padding: 48px 6% 56px; }
+    .index-heading { margin-bottom: 22px; align-items: flex-start; flex-direction: column; gap: 12px; }
     .index-heading h2, .signature-intro h2, .idea-copy h2 { font-size: clamp(34px, 9vw, 46px); }
     .index-description { max-width: 410px; font-size: 14px; }
     .experience-grid { grid-template-columns: 1fr; gap: 10px; }
-    .experience-card { min-height: 380px; }
+    .experience-card { min-height: clamp(230px, 70vw, 280px); }
     .card-caption strong { font-size: 30px; }
-    .signature-section { padding: 74px 7%; grid-template-columns: 1fr; gap: 38px; }
+    .signature-section { padding: 52px 7%; grid-template-columns: 1fr; gap: 28px; }
     .signature-intro h2 { font-size: clamp(34px, 9vw, 46px); }
     .signature-wordmark { right: -18%; bottom: -74px; font-size: 330px; }
-    .signature-steps article { padding: 15px 0; }
-    .idea-section { padding: 70px 6%; grid-template-columns: 1fr; gap: 32px; }
-    .idea-art { min-height: 340px; }
+    .signature-steps article { padding: 12px 0; }
+    .idea-section { padding: 52px 6%; grid-template-columns: 1fr; gap: 24px; }
+    .idea-art { min-height: clamp(220px, 70vw, 280px); }
     .idea-copy h2 { font-size: clamp(34px, 9vw, 46px); }
     .idea-details { margin-top: 26px; font-size: 6px; }
-    .contact-banner { min-height: 330px; padding: 63px 6%; }
+    .contact-banner { min-height: 310px; padding: 48px 6%; }
     .contact-banner h2 { font-size: clamp(34px, 9vw, 46px); }
     .contact-orbit { width: 320px; height: 320px; }
     .site-footer { min-height: 160px; padding: 27px 6%; align-items: flex-start; flex-wrap: wrap; gap: 15px; }
